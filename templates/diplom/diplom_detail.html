@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}
+    Документ: {{ diplom.name }}
+{% endblock %}
+{% block content %}
+    <div class="container py-5">
+        <div class="row">
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">
+                    Персональный номер: {{ diplom.reg_number }}
+                </li>
+                <li class="list-group-item">
+                    ФИО : {{ diplom.name }}
+                </li>
+                <li class="list-group-item">
+                    Дата рождения: {{ diplom.grant_date }}
+                </li>
+                </li>
+                <li class="list-group-item">
+                    Дата добавления: {{ diplom.add_date }}
+                </li>
+                 <li class="list-group-item">
+                    Срок действия: {{ diplom.year }}
+                </li>
+                <li class="list-group-item">
+                    Копия диплома: {{ diplom.copy }}
+                </li>
+            </ul>
+        </div> 
+        <div class="col-md-6 offset-md-4">
+            <a class="btn btn-primary" href="{% url 'diplom_spo:edit' diplom.pk %}">
+                Редактировать
+            </a>
+        </div>
+    </div>     
+{% endblock %}
