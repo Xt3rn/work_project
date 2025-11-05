@@ -1,19 +1,34 @@
 {% extends "base.html" %}
 {% block title %}
   {% if not is_edit %}
+<<<<<<< HEAD
+    Создание записи о Мед.полисе
+  {% else %}
+    Редактирование записи о Мед.полисе
+=======
     Создание записи о дипломе
   {% else %}
     Редактирование записи о дипломе
+>>>>>>> 0963acb87e05423018974b92a5d23be78db78a4b
   {% endif %}
 {% endblock %}
 {% block content %}
   {% if is_edit %}
-    {% with form_title='Редактирование записи о дипломе' form_url='diplom_spo:edit' url_param=diplom_id button_name='Редактировать' has_link_to_reset_password=False %}
+<<<<<<< HEAD
+    {% with form_title='Редактирование записи о Мед.полисе' form_url='diplom_spo:edit' url_param=diplom_id button_name='Редактировать' has_link_to_reset_password=False %}
       {% include 'templates/includes/diplom_form.html' %}
     {% endwith %}
   {% else %}
-    {% with form_title='Создание записи о дипломе' form_url='diplom_spo:create' button_name='Создать запись' has_link_to_reset_password=False %}
+    {% with form_title='Создание записи о Мед.полисе' form_url='diplom_spo:create' button_name='Создать запись' has_link_to_reset_password=False %}
       {% include 'templates/includes/diplom_form.html' %}
+=======
+    {% with form_title='Редактирование записи о дипломе' form_url='diplom_edit' url_param=diplom_id button_name='Редактировать' %}
+      {% include 'templates/diplom/diplom_form.html' %}
+    {% endwith %}
+  {% else %}
+    {% with form_title='Создание записи о дипломе' form_url='diplom_create' button_name='Создать запись' %}
+      {% include 'templates/diplom/diplom_form.html' %}
+>>>>>>> 0963acb87e05423018974b92a5d23be78db78a4b
     {% endwith %}
   {% endif %}
 {% endblock %}

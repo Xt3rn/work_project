@@ -20,6 +20,11 @@ from diplom_spo import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+<<<<<<< HEAD
     path('', views.index, name='index'),
     path('diplom/', include('diplom_spo.urls', namespace='diplom_spo'))
+=======
+    path('', views.index,),
+    path('diplom_spo/', include('diplom_spo.urls', namespace='diplom'))
+>>>>>>> 0963acb87e05423018974b92a5d23be78db78a4b
 ]
