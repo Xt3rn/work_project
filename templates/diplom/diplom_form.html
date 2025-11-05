@@ -8,13 +8,7 @@
         <form method="post">
         {% csrf_token %}
         {{ form.as_p }}
-<<<<<<< HEAD
         <button type="submit">Сохранить</button>
-=======
-        <a href="{% url 'diplom:index' %}">
-            <button type="submit">Сохранить</button>
-        <a/>
->>>>>>> 0963acb87e05423018974b92a5d23be78db78a4b
         <a href="{% url 'diplom:index' %}">Отмена</a>
         </form>
     </body>
